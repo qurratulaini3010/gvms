@@ -1,0 +1,10 @@
+{
+  "description": "Manage group bookings, staff access, guides, schedules, alerts, and monthly revenue reports in English or Bahasa Melayu, with conflict detection and export.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
